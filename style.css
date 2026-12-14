@@ -998,3 +998,114 @@ em {
     line-height: 1.5 !important;
     opacity: 1 !important;
     visibility: visible !important;
+
+
+/* =====================================
+   ÍCONES DE CONTATO E REDES
+===================================== */
+
+.social-section {
+    margin-top: 38px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+}
+
+.social-section h2 {
+    color: var(--blue);
+    margin-bottom: 25px;
+}
+
+.email-link {
+    display: inline-block;
+    color: var(--blue) !important;
+    font-weight: 600;
+    border-bottom: 1px solid var(--blue-light);
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px 20px;
+    max-width: 550px;
+}
+
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--blue);
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.social-icon {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--blue-light);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+
+    transition: all 0.25s ease;
+}
+
+.social-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.social-icon img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
+
+.lattes-icon {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+.social-item:hover {
+    color: var(--wine);
+}
+
+.social-item:hover .social-icon {
+    background: var(--wine-light);
+    border-color: var(--wine);
+    transform: translateY(-4px);
+}
+
+.social-item:hover .social-icon svg {
+    stroke: var(--wine);
+}
+
+.social-item:hover .social-icon img {
+    filter: invert(13%) sepia(48%) saturate(2500%) hue-rotate(310deg);
+}
+
+.social-item:hover .lattes-icon {
+    color: var(--wine);
+}
+
+@media (max-width: 500px) {
+    .social-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+}
