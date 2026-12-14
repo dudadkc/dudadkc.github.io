@@ -910,3 +910,43 @@ em {
 .page-head h1 em {
     color: #173B52 !important;
 }
+
+
+/* PÁGINA SOBRE */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+.about-photo {
+    width: 100%;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.about-text p:first-child {
+    margin-top: 0;
+}
+
+@media (max-width: 700px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-photo {
+        max-width: 280px;
+        margin: 0 auto;
+    }
+}
