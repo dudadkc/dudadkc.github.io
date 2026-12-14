@@ -950,3 +950,26 @@ em {
         margin: 0 auto;
     }
 }
+
+
+/* LINKS DOS TRABALHOS DE PESQUISA */
+
+.research-links {
+    margin-top: 28px;
+}
+
+.research-links p {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.research-links a {
+    color: #DCE7EB;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+.research-links a:hover {
+    color: #ffffff;
+}
