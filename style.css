@@ -973,3 +973,24 @@ em {
 .research-links a:hover {
     color: #ffffff;
 }
+
+/* PALAVRAS-CHAVE DOS PROJETOS */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.tags span {
+    display: inline-block;
+    padding: 7px 14px;
+    border: 1px solid #D5E0E3;
+    border-radius: 4px;
+    background-color: #DCE7EB;
+    color: #173B52;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
