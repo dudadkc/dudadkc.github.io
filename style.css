@@ -974,23 +974,27 @@ em {
     color: #ffffff;
 }
 
-/* PALAVRAS-CHAVE DOS PROJETOS */
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 22px;
+/* PALAVRAS-CHAVE DA PESQUISA ATUAL */
+
+.tags-atual {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    margin-top: 22px !important;
 }
 
-.tags span {
-    display: inline-block;
-    padding: 7px 14px;
-    border: 1px solid #D5E0E3;
-    border-radius: 4px;
-    background-color: #DCE7EB;
-    color: #173B52;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.4;
-}
+.tags-atual span {
+    display: inline-block !important;
+    width: auto !important;
+    padding: 8px 14px !important;
+    background-color: #DCE7EB !important;
+    color: #173B52 !important;
+    border: 1px solid #D5E0E3 !important;
+    border-radius: 4px !important;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
