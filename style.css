@@ -164,7 +164,7 @@ em {
 }
 
 .home h1 em {
-    color: var(--wine);
+    color: var(--blue);
 }
 
 .eyebrow {
@@ -198,11 +198,10 @@ em {
     width: min(100%, 370px);
     justify-self: center;
     position: relative;
-    padding: 12px;
-
-    background: var(--paper);
-    border: 1px solid #B8CBD3;
-    box-shadow: 8px 8px 0 var(--wine-light);
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
 }
 
 .photo-frame {
@@ -218,6 +217,7 @@ em {
     height: auto;
     border: none;
     border-radius: 0;
+    box-shadow: none;
     object-fit: cover;
 }
 
