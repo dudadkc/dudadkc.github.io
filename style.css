@@ -1109,3 +1109,16 @@ em {
         gap: 25px 15px;
     }
 }
+
+/* ÍCONE DO LINKEDIN */
+.linkedin-mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #173B52;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1;
+}
