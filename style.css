@@ -1122,3 +1122,81 @@ em {
     letter-spacing: -1.5px;
     line-height: 1;
 }
+
+
+/* =====================================
+   GALERIA DE FOTOS
+===================================== */
+
+.photo-section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+    border-bottom: 1px solid #D5E0E3;
+}
+
+.photo-section:last-of-type {
+    border-bottom: none;
+}
+
+.photo-section-heading {
+    max-width: 760px;
+    margin-bottom: 28px;
+}
+
+.photo-section-heading h2 {
+    color: #173B52;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.photo-section-heading > p:not(.eyebrow) {
+    color: #718087;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.photo-gallery-item {
+    margin: 0;
+    min-width: 0;
+}
+
+.photo-gallery-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.photo-gallery-item figcaption {
+    padding-top: 12px;
+    color: #718087;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+    .photo-section {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
+    .photo-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .photo-section-heading h2 {
+        font-size: 21px;
+    }
+}
