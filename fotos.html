@@ -1,59 +1,133 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Galeria de fotos de Maria Eduarda Furlan.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <title>Fotos | Maria Eduarda Furlan</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotos | Maria Eduarda Furlan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
 <header class="site-header">
-  <a class="brand" href="index.html">Maria Eduarda Furlan<span>.</span></a>
-  <nav aria-label="Navegação principal">
-    <a href="about.html">Sobre</a><a href="formacao.html">Formação</a>
-    <a href="pesquisa.html">Pesquisa</a><a href="experiencias.html">Experiências</a>
-    <a href="publicacoes.html">Produção</a><a href="cursos.html">Cursos</a>
-    <a href="fotos.html" aria-current="page">Fotos</a><a href="contato.html">Contato</a>
-  </nav>
-</header>
-<main>
-  <section class="page-head wrap">
-    <p class="eyebrow">REGISTROS & MEMÓRIAS</p>
-    <h1>Fotos <em>e momentos</em></h1>
-    <p class="lead">Um pouco da minha trajetória acadêmica, das experiências de campo e dos momentos que fazem parte da vida na ciência.</p>
-  </section>
-  <section class="content wrap">
-    <p>Este espaço reúne registros de atividades acadêmicas, trabalhos de campo, eventos, projetos e experiências relacionadas à minha formação e atuação.</p>
-    <div class="gallery">
-      <figure class="gallery-item">
-        <div class="gallery-placeholder"><span>Adicione uma foto</span></div>
-        <figcaption>Atividades de campo <small>Insira uma legenda para a fotografia.</small></figcaption>
-      </figure>
-      <figure class="gallery-item">
-        <div class="gallery-placeholder"><span>Adicione uma foto</span></div>
-        <figcaption>Pesquisa e laboratório <small>Insira uma legenda para a fotografia.</small></figcaption>
-      </figure>
-      <figure class="gallery-item">
-        <div class="gallery-placeholder"><span>Adicione uma foto</span></div>
-        <figcaption>Eventos e congressos <small>Insira uma legenda para a fotografia.</small></figcaption>
-      </figure>
-      <figure class="gallery-item">
-        <div class="gallery-placeholder"><span>Adicione uma foto</span></div>
-        <figcaption>Outros momentos <small>Insira uma legenda para a fotografia.</small></figcaption>
-      </figure>
+    <div class="wrap header-inner">
+        <a href="index.html" class="brand">Maria Eduarda Furlan</a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="about.html">Sobre</a>
+            <a href="formacao.html">Formação</a>
+            <a href="pesquisa.html">Pesquisa</a>
+            <a href="experiencias.html">Experiências</a>
+            <a href="publicacoes.html">Publicações</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="fotos.html" aria-current="page">Fotos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
     </div>
-    <p class="gallery-tip"><strong>Como adicionar suas fotos:</strong> coloque os arquivos de imagem na pasta <code>assets</code> e substitua cada bloco de exemplo por uma imagem. Por exemplo: <code>&lt;img src="assets/campo-01.jpg" alt="Atividade de campo"&gt;</code>.</p>
-  </section>
+</header>
+
+<main>
+
+    <section class="page-head">
+        <div class="wrap">
+            <p class="eyebrow">REGISTROS E EXPERIÊNCIAS</p>
+            <h1>Galeria de <em>fotos</em></h1>
+            <p class="lead">
+                Registros de atividades de campo, educação ambiental,
+                congressos e experiências ao longo da
+                minha trajetória acadêmica.
+            </p>
+        </div>
+    </section>
+
+    <!-- TRABALHO DE CAMPO E MORCEGOS -->
+    <section class="photo-section wrap">
+
+        <div class="photo-section-heading">
+            <p class="eyebrow">PESQUISA E CAMPO</p>
+            <h2>Trabalho de campo e morcegos</h2>
+            <p>
+                Registros de atividades de campo com morcegos,
+                observações e experiências em ambientes naturais.
+            </p>
+        </div>
+
+        <div class="photo-gallery">
+
+            <figure class="photo-gallery-item">
+                <img src="assets/campo-01.jpg"
+                     alt="Registro de trabalho de campo">
+                <figcaption>Trabalho de campo</figcaption>
+            </figure>
+
+            <figure class="photo-gallery-item">
+                <img src="assets/morcego-01.jpg"
+                     alt="Registro de atividade com morcegos">
+                <figcaption>Pesquisa com morcegos</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+
+    <!-- EDUCAÇÃO AMBIENTAL -->
+    <section class="photo-section wrap">
+
+        <div class="photo-section-heading">
+            <p class="eyebrow">EDUCAÇÃO AMBIENTAL</p>
+            <h2>Educação ambiental</h2>
+            <p>
+                Atividades de educação ambiental, sensibilização,
+                divulgação científica e aproximação da sociedade
+                com a biodiversidade.
+            </p>
+        </div>
+
+        <div class="photo-gallery">
+
+            <figure class="photo-gallery-item">
+                <img src="assets/educacao-01.jpg"
+                     alt="Atividade de educação ambiental">
+                <figcaption>Educação ambiental</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+
+    <!-- CONGRESSOS E APRESENTAÇÕES -->
+    <section class="photo-section wrap">
+
+        <div class="photo-section-heading">
+            <p class="eyebrow">EVENTOS</p>
+            <h2>Congressos e apresentações</h2>
+            <p>
+                Participação em eventos científicos, congressos,
+                apresentações de trabalhos e encontros acadêmicos.
+            </p>
+        </div>
+
+        <div class="photo-gallery">
+
+            <figure class="photo-gallery-item">
+                <img src="assets/congresso-01.jpg"
+                     alt="Participação em congresso científico">
+                <figcaption>Evento científico</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
 </main>
+
 <footer class="footer">
-  <a class="brand" href="index.html">Maria Eduarda Furlan<span>.</span></a>
-  <p>Feito com curiosidade e propósito. © <span class="year"></span></p>
-  <a href="#">Voltar ao topo ↑</a>
+    <div class="wrap">
+        <p>© 2026 · Maria Eduarda Furlan</p>
+    </div>
 </footer>
-<script>document.querySelectorAll(".year").forEach(e=>e.textContent=new Date().getFullYear())</script>
+
 </body>
 </html>
