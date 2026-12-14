@@ -668,7 +668,7 @@ em {
 }
 
 .footer > a:last-child {
-    color: var(--wine-light);
+    color: var(--white);
     font-size: 0.75rem;
     font-weight: 600;
 }
@@ -902,4 +902,11 @@ em {
     .gallery {
         grid-template-columns: 1fr;
     }
+}
+
+/* TÍTULOS DAS PÁGINAS INTERNAS EM AZUL */
+
+.page-head h1,
+.page-head h1 em {
+    color: #173B52 !important;
 }
