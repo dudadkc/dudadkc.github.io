@@ -1201,24 +1201,20 @@ em {
     }
 }
 
-.inat-link {
+.page-head .inat-link {
     margin-top: 8px;
-    margin-bottom: 0;
-    text-align: left;
+    font-size: 14px;
+    color: #718087;
 }
 
-.inat-link a {
-    display: inline-block;
+.page-head .inat-link a {
     color: #173B52;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
     border-bottom: 1px solid #315B70;
-    padding-bottom: 3px;
+    padding-bottom: 2px;
 }
 
-.inat-link a:hover {
+.page-head .inat-link a:hover {
     color: #560924;
-    border-color: #560924;
 }
