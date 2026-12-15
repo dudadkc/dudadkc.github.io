@@ -1202,14 +1202,16 @@ em {
 }
 
 .inat-link {
-    margin-top: 18px;
-    margin-bottom: 25px;
+    margin-top: 8px;
+    margin-bottom: 0;
+    text-align: left;
 }
 
 .inat-link a {
+    display: inline-block;
     color: #173B52;
     font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
     text-decoration: none;
     border-bottom: 1px solid #315B70;
