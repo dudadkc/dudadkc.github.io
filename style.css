@@ -1200,3 +1200,23 @@ em {
         font-size: 21px;
     }
 }
+
+.inat-link {
+    margin-top: 18px;
+    margin-bottom: 25px;
+}
+
+.inat-link a {
+    color: #173B52;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #315B70;
+    padding-bottom: 3px;
+}
+
+.inat-link a:hover {
+    color: #560924;
+    border-color: #560924;
+}
